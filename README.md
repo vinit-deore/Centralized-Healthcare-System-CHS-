@@ -1,2 +1,11 @@
-# Centralized-Healthcare-System-CHS-
-Centralized Healthcare System (CHS) is a secure, offline-first digital healthcare platform that connects clinics, labs, pharmacies, and blood banks using QR-based patient IDs, prescription validation, and privacy-preserving medical alerts to improve safety and efficiency in local healthcare.
+
+  # Complete Healthcare Web App
+
+  This is a code bundle for Complete Healthcare Web App. The original project is available at https://www.figma.com/design/9uPiWhbxJSYcln3cR4efDT/Complete-Healthcare-Web-App.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
